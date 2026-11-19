@@ -1,2 +1,1 @@
 CONFIGURAÇÕES INICIAIS 2.0
-linha de teste
